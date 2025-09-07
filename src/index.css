@@ -1,4 +1,6 @@
 body {
+  text-align: center;
+
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
@@ -10,4 +12,100 @@ body {
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
+}
+ul {
+  display: flex;
+  flex-direction: column; /* stack items vertically */
+  gap: 10px;              /* space between list items */
+  padding: 0;
+  list-style: none;       /* remove default bullets */
+  max-width: 400px;       /* limit width */
+  margin: 20px auto;      /* center horizontally */
+}
+
+li {
+  background-color: rgba(128, 128, 128, 0.5);
+  padding: 8px 12px;
+  font-weight: 500;
+  font-size: 18px;
+  border-radius: 8px;
+  display: flex;          /* align checkbox, text, trash icon */
+  align-items: center;
+  gap: 8px;
+  width: 100%;            /* take full width of ul but not the screen */
+}
+
+input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+label {
+  cursor: pointer;
+  user-select: none;
+  flex: 1;
+  padding: 8px;
+  font-size: larger;               /* label expands to fill space */
+}
+
+svg {
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+svg:hover {
+  color: red;
+}
+header {
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 2.5rem;
+    color: white;
+    font-weight: 700;
+    padding: 10px;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.1);
+    background-color: blue;
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: blue;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-weight: 700;
+    font-size: 2rem;
+}
+.addForm input{
+  font-size: 1.8rem;
+  color: rgba(0, 0, 0, 0.754);
+  border: solid;
+  padding: 3px;
+  border-radius: 5px;
+  margin-top: 15px;
+}
+form button{
+  font-size: 1.7rem;
+  padding-top: 5px;
+  margin-left: 5px;
+  background-color: rgba(0, 0, 255, 0.75);
+  color: white;
+  border-radius: 5px;
+  border: none;
+}
+form button:active{
+  background-color: blue;
+}
+
+.searchForm input{
+  padding: 5px;
+  font-size: 1.4rem;
+  border-radius: 5px;
+  border: solid;
 }
